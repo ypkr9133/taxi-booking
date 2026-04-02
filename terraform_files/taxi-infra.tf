@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "taxi-server" {
-    ami = "ami-0ec10929233384c7f"
+    ami = "ami-04680790a315cd58d"
     instance_type = "t2.medium"
     key_name = "taxi"
     //security_groups = [ "demo-sg" ]
